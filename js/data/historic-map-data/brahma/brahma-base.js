@@ -405,7 +405,8 @@ export const brahmaBaseData = [
         mother: 'shatarupa_brahma',
         gender: 'female',
         parichay: 'स्वायंभुव मनु और शतरूपा की पुत्री, जिनका विवाह रुचि प्रजापति से हुआ।',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'स्वायंभुव मनु परिवार'
     },
     {
         id: 'ruci_prajapati',
@@ -445,7 +446,8 @@ export const brahmaBaseData = [
         mother: 'shatarupa_brahma',
         gender: 'female',
         parichay: 'स्वायंभुव मनु और शतरूपा की पुत्री, जिनका विवाह कर्दम प्रजापति से हुआ और जिनसे कपिल मुनि का जन्म हुआ।',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'स्वायंभुव मनु परिवार'
     },
     {
         id: 'kardama_prajapati',
@@ -629,7 +631,8 @@ export const brahmaBaseData = [
         spouseOf: 'daksha',
         gender: 'female',
         parichay: 'स्वायंभुव मनु और शतरूपा की पुत्री, जिनका विवाह दक्ष प्रजापति से हुआ।',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'स्वायंभुव मनु परिवार'
     },
 
     {
@@ -640,7 +643,8 @@ export const brahmaBaseData = [
         mother: 'shatarupa_brahma',
         gender: 'male',
         parichay: 'स्वायंभुव मनु और शतरूपा के पुत्र, जो एक महान राजा हुए। इन्हीं के पुत्र भक्त ध्रुव थे।',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'स्वायंभुव मनु परिवार'
     },
     {
         id: 'suniti',
@@ -667,7 +671,8 @@ export const brahmaBaseData = [
         parent: 'uttanapada',
         mother: 'suruchi',
         gender: 'male',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'उत्तानपाद के पुत्र'
     },
     {
         id: 'dhruva',
@@ -676,7 +681,8 @@ export const brahmaBaseData = [
         parent: 'uttanapada',
         mother: 'suniti',
         gender: 'male',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'उत्तानपाद के पुत्र'
     },
     {
         id: 'shlishti',
@@ -784,7 +790,8 @@ export const brahmaBaseData = [
         mother: 'shatarupa_brahma',
         gender: 'male',
         parichay: 'स्वायंभुव मनु और शतरूपा के पुत्र। इन्होंने अपने रथ के पहियों से पृथ्वी पर सात समुद्र और सात द्वीप बनाए।',
-        yug: 'satya'
+        yug: 'satya',
+        clusterName: 'स्वायंभुव मनु परिवार'
     },
     {
         id: 'agnidhra',
@@ -793,6 +800,7 @@ export const brahmaBaseData = [
         parent: 'priyavrata',
         gender: 'male',
         yug: 'satya',
+        clusterName: 'प्रियव्रत के पुत्र',
         parichay: 'जम्बूद्वीप (एशिया) के प्रथम शासक।'
     },
     {
@@ -2065,8 +2073,7 @@ export const brahmaBaseData = [
         name: 'अरुंधती',
         subtitle: 'वशिष्ठ पत्नी',
                 spouseOf: 'vashistha',
-        yug: 'satya',
-        clusterName: 'वशिष्ठ वंश'
+        yug: 'satya'
     },
     {
         id: 'shakti',
@@ -2075,7 +2082,7 @@ export const brahmaBaseData = [
         parent: 'vashistha',
         mother: 'arundhati',
         yug: 'satya',
-        clusterName: 'वशिष्ठ वंश'
+        clusterName: 'वशिष्ठ परिवार'
     },
     {
         id: 'adrishyanti',

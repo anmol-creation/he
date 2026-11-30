@@ -7,7 +7,8 @@ export const chandravanshCoreData = [
   mother: 'anasuya_chandra',
   lineLabel: 'दत्तात्रेय',
   gender: 'male',
-  yug: 'satya'
+  yug: 'satya',
+  clusterName: 'अत्रि वंश'
 },
     {
   id: 'durvasa_chandra',
@@ -17,7 +18,8 @@ export const chandravanshCoreData = [
   mother: 'anasuya_chandra',
   lineLabel: 'दुर्वासा',
   gender: 'male',
-  yug: 'satya'
+  yug: 'satya',
+  clusterName: 'अत्रि वंश'
 },
     {
   id: 'chandra_chandra',
@@ -27,7 +29,8 @@ export const chandravanshCoreData = [
   gender: 'male',
   lineLabel: 'चंद्र',
   mother: 'anasuya_chandra',
-  yug: 'satya'
+  yug: 'satya',
+  clusterName: 'अत्रि वंश'
 },
     {
   id: 'tara_chandra',

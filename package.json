@@ -1,7 +1,11 @@
 {
   "scripts": {
     "test": "playwright test",
-    "start": "node kundali-engine/server.js"
+    "start": "node kundali-engine/server.js",
+    "bot:repo": "node bots/repo-manager-bot.js",
+    "bot:lineage": "node bots/lineage-bot-runner.js",
+    "bot:frontend": "node bots/frontend-agents.js",
+    "bot:ui": "node bots/lineage-ui-node-bots.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",
