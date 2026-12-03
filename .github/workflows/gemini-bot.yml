@@ -30,11 +30,12 @@ jobs:
       - name: Run Gemini AI Task
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_CLI_TRUST_WORKSPACE: "true"
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
           COMMENT_BODY: ${{ github.event.comment.body }}
         run: |
-          gemini -m gemini-3.5-flash-lite --yolo -p "Tum ek GitHub coding bot ho. Is task ko complete karo: $ISSUE_TITLE - $ISSUE_BODY - $COMMENT_BODY"
+          gemini -m gemini-3.5-flash-lite --yolo --skip-trust -p "Tum ek GitHub coding bot ho. Is task ko complete karo: $ISSUE_TITLE - $ISSUE_BODY - $COMMENT_BODY"
 
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v7
