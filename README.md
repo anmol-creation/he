@@ -62,3 +62,6 @@ All original data changes require discussion and permission. When adding to the 
 ## React Lineage Map Redesign
 
 The new Spiritual-Modern React Flow Lineage map is available at `/pages/react-historic-map.html`. It replaces the older Canvas-based rendering engine and uses React without a build step via Babel and Import Maps.
+
+---
+*Built with Gemini Bot*
